@@ -21,7 +21,7 @@
     "@biomejs/biome": "^2.5.0",
     "@vitejs/plugin-react": "^4.3.0",
     "sass": "^1.71.1",
-    "ultracite": "^7.10.3",
+    "ultracite": "^8.4.2",
     "vite": "^6.0.0"
   }
 }
